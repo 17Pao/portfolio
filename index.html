@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nguyen Gia Bao | Automation & Electrical Engineer</title>
+<meta name="description" content="Automation and electrical engineer working on Modbus, RS-485/RS-232, PLC/SCADA and remote monitoring software.">
+<style>
+:root{--bg:#f6f8f8;--panel:#fff;--ink:#14211f;--soft:#51625f;--line:#cbd5d3;--acc:#00695c;--warn:#a63a12;--ok:#1b6e3c;
+--head:Bahnschrift,"DIN Alternate","Roboto Condensed","Segoe UI",sans-serif;--body:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:Consolas,"SF Mono",Menlo,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#101817;--panel:#172220;--ink:#e6eeec;--soft:#a0b2ae;--line:#33433f;--acc:#5cc9b7;--warn:#f0936d;--ok:#7bcf98}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 var(--body)}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--acc);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance;font-weight:600}
+h1{font-size:clamp(2.3rem,6vw,3.9rem)}
+h2{font-size:1.9rem}
+h3{font-size:1.35rem}
+p{margin:0;max-width:66ch}
+nav .w{display:flex;flex-wrap:wrap;gap:6px 24px;padding-block:18px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--acc);text-decoration:underline}
+nav a:first-child{font-family:var(--head);font-weight:600;margin-right:auto}
+header{padding:52px 0 44px}
+header p{font-size:1.2rem;color:var(--soft);margin-top:18px}
+section{padding:52px 0;border-top:1px solid var(--line)}
+.lead{color:var(--soft);margin-top:10px}
+.scroll{overflow-x:auto}
+.chain{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.chain li{border-top:3px solid var(--acc);padding:16px 18px 0 0;position:relative}
+.chain li::before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.chain b{display:block;font-family:var(--head);font-size:1.12rem}
+.chain span{color:var(--soft);font-size:.95rem}
+.chain code{display:block;margin-top:6px;color:var(--acc);font-size:.88rem}
+code,textarea,.hex{font-family:var(--mono)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px 44px;padding:34px 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border:0;padding-bottom:0}
+.proj .stack{color:var(--soft);margin-top:8px;font-size:.95rem}
+.flow{font-family:var(--mono);font-size:.88rem;background:var(--panel);border:1px solid var(--line);padding:12px 14px;white-space:nowrap;overflow-x:auto;margin:14px 0}
+dl{margin:0}dt{font-weight:600;margin-top:12px}dd{margin:2px 0 0;color:var(--soft);max-width:64ch}
+.tool{background:var(--panel);border:1px solid var(--line);padding:22px;margin-top:24px}
+.tool label{font-weight:600;display:block;margin-bottom:6px}
+textarea{width:100%;min-height:58px;padding:10px;font-size:1.05rem;border:1px solid var(--soft);background:var(--bg);color:var(--ink);resize:vertical}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+button{font:inherit;padding:8px 14px;min-height:42px;border:1px solid var(--soft);background:transparent;color:var(--ink);cursor:pointer;border-radius:3px}
+button:hover{border-color:var(--acc);color:var(--acc)}
+.res{min-height:215px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}.hex{white-space:nowrap}
+.good{color:var(--ok);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.job{display:grid;grid-template-columns:210px minmax(0,1fr);gap:4px 32px;margin-top:28px}
+.job time{color:var(--soft)}.job ul{margin:8px 0 0;padding-left:20px;max-width:66ch}
+.skills{margin-top:20px}.skills th{width:210px}
+footer{border-top:1px solid var(--line);padding:32px 0 56px}
+@media(max-width:760px){.chain{grid-template-columns:1fr;border-left:3px solid var(--acc);margin-left:6px}.chain li{border:0;padding:0 0 22px 22px}.chain li::before{left:-8px;top:6px}
+.proj,.job{grid-template-columns:minmax(0,1fr)}.skills th{width:auto}section{padding:40px 0}header{padding:32px 0}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="w"><a href="#top">Nguyen Gia Bao</a><a href="#projects">Projects</a><a href="#frame">Modbus decoder</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<main id="top">
+<header><div class="w">
+<h1>I connect field instruments to software that people rely on.</h1>
+<p>Automation and electrical engineer in Ho Chi Minh City. I work on PLC/SCADA, Modbus and serial links, Linux gateways, and the monitoring systems behind online wastewater stations.</p>
+<ol class="chain">
+<li><b>Sensor</b><span>pH, NH4, COD, TSS, flow</span><code>RS-485, RS-232, 4–20 mA</code></li>
+<li><b>Station gateway</b><span>Read, calibrate, display, store</span><code>Raspberry Pi CM4, Linux</code></li>
+<li><b>Data delivery</b><span>Timestamped files with status codes</span><code>FTP, VPN</code></li>
+<li><b>Monitoring</b><span>Rules, dashboard, alerts, reports</span><code>Node.js, SQLite</code></li>
+</ol>
+</div></header>
+
+<section id="projects"><div class="w">
+<h2>Projects</h2>
+<p class="lead">Work projects are described without customer names, addresses or live data.</p>
+
+<article class="proj"><div><h3>Station monitoring system</h3><p class="stack">Node.js, Express, SQLite (WAL), FTP, SMTP, Zalo bot</p><p class="stack">Running in production for about 20 wastewater stations.</p></div>
+<div><p>A central service that reads the files each station sends, checks them, and tells people when something is wrong.</p>
+<div class="flow" tabindex="0">FTP files → scanner → parser → rules → SQLite → dashboard / email / Zalo</div>
+<dl><dt>Different station software, different file contents</dt><dd>Parameter names vary and values can be missing. The parser tolerates empty fields and maps each name to one standard set.</dd>
+<dt>A bad reading is not always out of range</dt><dd>Separate rules cover offline stations, stuck values, spikes, zero values, sensor status codes and readings close to a limit.</dd>
+<dt>Too many repeated alerts</dt><dd>Alerts are grouped into digests, and a cooldown stops the same fault from being sent again straight away.</dd></dl></div></article>
+
+<article class="proj"><div><h3>RS-485 / Modbus test tool</h3><p class="stack">Python, Tkinter, pyserial, standalone Windows build</p></div>
+<div><p>A bench tool for checking Modbus RTU devices, 4–20 mA modules and pulse modules from a laptop.</p>
+<div class="flow" tabindex="0">USB-RS485 → frame parser → CRC check → register decode → channel value</div>
+<dl><dt>Two ways to use the bus</dt><dd>Poll devices as a master, or only listen while another controller is polling and decode the traffic.</dd>
+<dt>Registers that look right but read wrong</dt><dd>Each channel has its own address, data type, byte order and scale, so word-swapped floats can be read correctly.</dd>
+<dt>Testing without hardware</dt><dd>Simulated devices can answer slowly or stay silent. The 24 automated tests run without a serial port.</dd></dl></div></article>
+
+<article class="proj"><div><h3>CM4 data logger</h3><p class="stack">Node.js, React, Modbus RTU/TCP, Socket.IO, FTP</p><p class="stack">Built on an existing company codebase and piloted at several stations.</p></div>
+<div><p>Touchscreen software for the station gateway: reads sensors, applies calibration, stores data and uploads it.</p>
+<div class="flow" tabindex="0">Modbus → raw value → calibration → screen + files → FTP with retry</div>
+<dl><dt>Sensors that need more than gain and offset</dt><dd>Multi-point calibration fits a first or second order curve by least squares, solved with pivoted Gaussian elimination.</dd></dl></div></article>
+
+<article class="proj"><div><h3>Serial link checker</h3><p class="stack">Node.js, RS-232, systemd</p></div>
+<div><p>A command-line tool that shows whether the serial connection to a water-quality sensor is stable.</p>
+<dl><dt>Port names change after a cable is replugged</dt><dd>It scans for the port that is sending data, then reconnects with a delay that grows from 1 to 15 seconds.</dd>
+<dt>An open port can still be silent</dt><dd>A watchdog treats missing data as a lost signal. A loopback mode checks the wiring before the sensor is connected.</dd></dl></div></article>
+
+<article class="proj"><div><h3>Sign language recognition</h3><p class="stack">Python, MediaPipe, LSTM</p><p class="stack">Graduation thesis, scored 8.9/10.</p><p class="stack"><a href="https://github.com/17Pao/sign-language-lstm">Source code on GitHub</a></p></div>
+<div><p>Real-time recognition that feeds MediaPipe hand landmarks into an LSTM sequence model.</p></div></article>
+</div></section>
+
+<section id="frame"><div class="w">
+<h2>Modbus RTU decoder</h2>
+<p class="lead">Paste a frame in hex. The page checks its CRC and shows how the same registers read in each byte order, a common cause of wrong values on site.</p>
+<div class="tool"><label for="hex">Frame (hex)</label>
+<textarea id="hex" spellcheck="false" autocomplete="off"></textarea>
+<div class="pre"><button data-p="010300000002">Read request</button><button data-p="0103040000 40E0">Float response</button><button data-p="018302">Exception</button><button data-p="0103040000 40E0" data-bad="1">Corrupted frame</button></div>
+<div class="res scroll" id="out" aria-live="polite"></div></div>
+</div></section>
+
+<section id="experience"><div class="w">
+<h2>Experience</h2>
+<div class="job"><time>Jun 2026 – present</time><div><h3>Automation & Electrical Engineer</h3><p>Nhat Tinh Environmental Technology Solutions JSC (WSC)</p><ul><li>Operate and troubleshoot about 20 online wastewater stations, mostly remotely.</li><li>Built the monitoring system above, from server setup to production.</li><li>Trace and resend missing files to the environmental authority.</li><li>Fixed an FTP flooding bug on 11 stations.</li></ul></div></div>
+<div class="job"><time>Feb – Mar 2026</time><div><h3>Tendering Engineer</h3><p>Hoang Phat TCT JSC</p><ul><li>Prepared BOQs and quotations from drawings and technical specifications.</li></ul></div></div>
+<div class="job"><time>Sep 2025 – Jan 2026</time><div><h3>Technical Engineer</h3><p>Nhat Tin Technology and Services Co., Ltd</p><ul><li>Installed, commissioned and maintained wastewater and air-emission monitoring systems at factory sites.</li></ul></div></div>
+<div class="job"><time>Jul – Sep 2024</time><div><h3>Electrical Engineer Intern</h3><p>ESTEC Automation & Digitalization</p><ul><li>Designed and programmed a pump and tank control system with TIA Portal V19 and WinCC Unified.</li></ul></div></div>
+<div class="job"><time>Nov 2025</time><div><h3>B.Eng. Electrical and Electronic Engineering</h3><p>Ho Chi Minh City University of Technology (HCMUT), Advanced Program. Specialized in automatic control. Classification: Good.</p></div></div>
+<div class="scroll"><table class="skills"><tbody>
+<tr><th scope="row">PLC / SCADA</th><td>Siemens TIA Portal, WinCC Unified, LAD; VFD and HMI (basic)</td></tr>
+<tr><th scope="row">Programming</th><td>Python, Node.js, Linux; C (basic)</td></tr>
+<tr><th scope="row">Communication</th><td>Modbus RTU/TCP, RS-485, RS-232, FTP, VPN</td></tr>
+<tr><th scope="row">Tools</th><td>AutoCAD (basic), Excel for BOQ</td></tr>
+<tr><th scope="row">Languages</th><td>Vietnamese, English (TOEIC 800), German (basic)</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Contact</h2><p class="lead">Open to automation, IoT and technical engineering roles. Email <a href="mailto:ngbao201103@gmail.com">ngbao201103@gmail.com</a> or find me on <a href="https://www.linkedin.com/in/bao-nguyen-8064b0399">LinkedIn</a> and <a href="https://github.com/17Pao">GitHub</a>.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id),hx=b=>[...b].map(x=>x.toString(16).toUpperCase().padStart(2,'0')).join(' ');
+function crc(b){let c=0xFFFF;for(const x of b){c^=x;for(let i=0;i<8;i++)c=c&1?(c>>1)^0xA001:c>>1}return[c&255,c>>8]}
+const EX={1:'Illegal function',2:'Illegal data address',3:'Illegal data value',4:'Device failure',6:'Device busy'};
+const FC={1:'Read coils',2:'Read discrete inputs',3:'Read holding registers',4:'Read input registers',5:'Write single coil',6:'Write single register',15:'Write multiple coils',16:'Write multiple registers'};
+function decode(){
+ const s=$('hex').value.replace(/0x/gi,'').replace(/[\s,;-]/g,'');
+ if(!s)return $('out').textContent='Enter a frame or choose an example.';
+ if(/[^0-9a-f]/i.test(s)||s.length%2||s.length<8)return $('out').textContent='Enter at least 4 full bytes, for example 01 03 00 00 00 02 C4 0B.';
+ const b=s.match(/../g).map(x=>parseInt(x,16)),n=b.length,c=crc(b.slice(0,-2)),ok=c[0]===b[n-2]&&c[1]===b[n-1],f=b[1],r=[];
+ const add=(h,m)=>r.push([h,m]);
+ add(hx([b[0]]),'Device address '+b[0]);
+ if(f&128){add(hx([f]),'Error reply to: '+(FC[f&127]||'function '+(f&127)));if(n===5)add(hx([b[2]]),EX[b[2]]||'Exception code '+b[2])}
+ else{add(hx([f]),FC[f]||'Function '+f);
+  if(f>=1&&f<=4&&n===b[2]+5){const d=b.slice(3,-2);add(hx([b[2]]),b[2]+' data bytes');
+   if(f>2&&d.length%2===0){const w=[];for(let i=0;i<d.length;i+=2)w.push(d[i]*256+d[i+1]);add(hx(d),'Registers (unsigned): '+w.join(', '));
+    if(d.length===4)for(const[k,o]of Object.entries({ABCD:[0,1,2,3],CDAB:[2,3,0,1],BADC:[1,0,3,2],DCBA:[3,2,1,0]})){const v=new DataView(new ArrayBuffer(4));o.forEach((p,i)=>v.setUint8(i,d[p]));add(k,'Float: '+Number(v.getFloat32(0).toPrecision(6)))}}
+   else add(hx(d),'Data')}
+  else if(f>=1&&f<=4&&n===8){add(hx(b.slice(2,4)),'Start address '+(b[2]*256+b[3]));add(hx(b.slice(4,6)),'Quantity '+(b[4]*256+b[5]))}
+  else add(hx(b.slice(2,-2)),'Data')}
+ add(hx(b.slice(-2)),ok?'CRC correct':'CRC error, expected '+hx(c));
+ const t=document.createElement('table');r.forEach(([h,m],i)=>{const q=t.insertRow(),x=q.insertCell(),y=q.insertCell();x.className='hex';x.textContent=h;y.textContent=m;if(i===r.length-1)y.className=ok?'good':'bad'});
+ $('out').replaceChildren(t)}
+document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{const b=e.dataset.p.replace(/ /g,'').match(/../g).map(x=>parseInt(x,16)),c=crc(b);if(e.dataset.bad)b[5]^=1;$('hex').value=hx([...b,...c]);decode()});
+$('hex').oninput=decode;document.querySelectorAll('[data-p]')[1].click();
+</script>
+</body></html>

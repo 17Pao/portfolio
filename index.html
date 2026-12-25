@@ -61,7 +61,7 @@ label{display:grid;grid-template-columns:1fr auto;font-weight:500}output{font-we
 figure img{border:1px solid var(--hmi2);border-radius:6px}
 .fault{background:var(--hmi);margin-top:clamp(56px,7vw,96px);padding-block:clamp(40px,5vw,68px)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:28px}.steps li{border-top:4px solid var(--ink);padding-top:14px}.steps li:nth-child(2){border-color:var(--red)}.steps li:nth-child(3){border-color:var(--run)}.steps b{display:block;font:700 1.35rem var(--head);margin-bottom:6px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px;padding-top:clamp(56px,7vw,96px)}.two h3{margin-top:18px;font-size:1.6rem}.two p{margin-top:8px}.two img{height:clamp(220px,27vw,330px);object-fit:cover;object-position:0 0}.two .m{object-fit:contain;object-position:50%;background:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px;padding-top:clamp(56px,7vw,96px)}.two h3{margin-top:18px;font-size:1.6rem}.two p{margin-top:8px}.two img{aspect-ratio:1500/630}.two .m{object-fit:contain;object-position:50%;background:#fff}
 .exp{background:var(--hmi);padding-block:clamp(56px,7vw,88px)}.exp ol{margin-top:28px}.exp li{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1.2fr);gap:4px 32px;padding:16px 0;border-top:1px solid #93a19d}.exp b{font:700 1.25rem/1.2 var(--head);display:block}.exp time{font-weight:600}
 .sk{padding-block:clamp(56px,7vw,88px)}.sk dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;margin-top:28px}.sk dt{font:700 1.25rem var(--head);border-top:3px solid var(--ink);padding-top:12px}.sk dd{margin-top:6px}
 footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:12px}
@@ -84,11 +84,11 @@ footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:
 <path class="flow i" d="M0 262H108M192 262H226V60H330V90" fill="none" stroke="#2b83ad" stroke-width="8" stroke-dasharray="14 10"/><path class="flow o" d="M510 276H640" fill="none" stroke="#2b83ad" stroke-width="8" stroke-dasharray="14 10"/>
 <path d="M110 322L126 292H174L190 322Z" fill="#8b9996"/><circle id="pc" cx="150" cy="262" r="42" fill="#f4f6f5" stroke="#10211f" stroke-width="4"/><g class="imp" fill="#10211f"><path d="M146 258V232L160 242Z"/><path d="M154 258H180L170 272Z"/><path d="M154 266V292L140 282Z"/><path d="M146 266H120L130 252Z"/></g>
 <rect x="306" y="86" width="204" height="210" fill="#f4f6f5"/><rect id="water" x="306" y="191" width="204" height="105" fill="#2b83ad"/><path d="M306 78V296H510V78" fill="none" stroke="#10211f" stroke-width="5"/>
-<g id="marks" stroke="#10211f" stroke-width="2"><path id="m1" d="M494 0H516"/><path id="m2" d="M494 0H516"/></g>
+<g id="marks" stroke="#10211f" stroke-width="2"><path id="m1" d="M298 0H320"/><path id="m2" d="M298 0H320"/></g>
 <path d="M408 44V110" stroke="#10211f" stroke-width="4"/><circle cx="408" cy="34" r="21" fill="#f4f6f5" stroke="#10211f" stroke-width="3"/><text x="408" y="40" text-anchor="middle">LT</text>
 <path d="M560 258L600 294V258L560 294Z" fill="#f4f6f5" stroke="#10211f" stroke-width="3"/>
 <rect x="352" y="170" width="112" height="46" rx="3" fill="#fff" stroke="#10211f" stroke-width="2"/><text id="lv" x="408" y="203" text-anchor="middle" style="font-size:29px">50.0 %</text>
-<text x="60" y="206">Pump</text><text id="pt" x="60" y="186" style="font-weight:700">Running</text><text x="580" y="246" text-anchor="middle">Outlet</text><text id="t1" x="522" y="0"></text><text id="t2" x="522" y="0"></text>
+<text x="60" y="206">Pump</text><text id="pt" x="60" y="186" style="font-weight:700">Running</text><text x="580" y="246" text-anchor="middle">Outlet</text><text id="t1" x="292" y="0" text-anchor="end"></text><text id="t2" x="292" y="0" text-anchor="end"></text>
 </svg></div>
 <div class="face"><div class="seg" role="group" aria-label="Mode"><button id="auto" aria-pressed="true">Auto</button><button id="man" aria-pressed="false">Manual</button></div>
 <div class="seg" role="group" aria-label="Manual pump control"><button id="start" disabled>Start pump</button><button id="stop" disabled>Stop pump</button></div>
@@ -106,7 +106,7 @@ footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:
 <figure><img src="img/logger-1600.webp" srcset="img/logger-800.webp 800w,img/logger-1600.webp 1600w" sizes="(max-width:900px) 94vw,720px" width="1536" height="960" decoding="sync" alt="Data logger touchscreen with seven sensor readings and buttons for maintenance and calibration"><figcaption class="cap">Sample data from a simulated sensor. This is a later version of the interface.</figcaption></figure></article>
 </div>
 <div class="fault"><div class="w"><h3>Finding the cause of an FTP flood</h3><ol class="steps"><li><b>Symptom</b>Stations opened so many FTP sessions that the server became unstable.</li><li><b>Cause</b>The upload code opened a new connection for every file, retried at once, and let runs overlap.</li><li><b>Fix</b>One connection per run, one run at a time, at most 200 files. I deployed it remotely to 11 stations.</li></ol></div></div>
-<div class="w two"><article><img src="img/rs485-1600.webp" srcset="img/rs485-800.webp 800w,img/rs485-1600.webp 1600w" sizes="(max-width:620px) 94vw,570px" width="1500" height="978" decoding="sync" alt="RS-485 test tool showing 4 to 20 mA channels and pulse inputs"><h3>RS-485 / Modbus test tool</h3><p>A Windows program that polls Modbus RTU devices, listens to a live bus, and tests 4–20 mA and pulse modules. Shown in demo mode.</p><p class="by">Python</p></article>
+<div class="w two"><article><img src="img/rs485-1600.webp" srcset="img/rs485-800.webp 800w,img/rs485-1600.webp 1600w" sizes="(max-width:620px) 94vw,570px" width="1500" height="630" decoding="sync" alt="RS-485 test tool showing 4 to 20 mA channels and pulse inputs"><h3>RS-485 / Modbus test tool</h3><p>A Windows program that polls Modbus RTU devices, listens to a live bus, and tests 4–20 mA and pulse modules. Shown in demo mode.</p><p class="by">Python</p></article>
 <article><img class="m" src="img/sign.webp" width="775" height="690" decoding="sync" alt="Confusion matrix of the sign language model for 26 letters"><h3>Sign language recognition</h3><p>Graduation thesis, scored 8.9/10. It reads hand signs from a camera in real time. <a href="https://github.com/17Pao/sign-language-lstm">View the code</a></p><p class="by">Python, MediaPipe, LSTM</p></article></div>
 </section>
 
@@ -140,7 +140,7 @@ function text(e,t){if(e.textContent!==t)e.textContent=t}
 function draw(){
   $('water').setAttribute('y',y(L));$('water').setAttribute('height',L*2.1);text($('lv'),L.toFixed(1)+' %');text($('pt'),run?'Running':'Stopped');
   $('pc').setAttribute('fill',run?'#ffb000':'#f4f6f5');$('hmi').classList.toggle('on',run&&!paused);document.querySelector('.flow.o').classList.toggle('go',+dm.value>0&&L>0&&!paused);
-  [['1',lo],['2',hi]].forEach(([n,s])=>{$('m'+n).setAttribute('d',`M494 ${y(s.value)}H516`);$('t'+n).setAttribute('y',y(s.value)+5);text($('t'+n),s.value+'%')});
+  [['1',lo],['2',hi]].forEach(([n,s])=>{$('m'+n).setAttribute('d',`M298 ${y(s.value)}H320`);$('t'+n).setAttribute('y',y(s.value)+5);text($('t'+n),s.value+'%')});
   text($('loo'),lo.value+'%');text($('hio'),hi.value+'%');text($('dmo'),dm.value+'%');
   const A=mode==='auto';text($('now'),A?(run?`Now: filling until ${hi.value}%`:`Now: waiting for ${lo.value}%`):`Now: manual, pump ${run?'on':'off'}`);
   [[`Auto and level ≤ ${lo.value}%: start pump`,A&&L<=+lo.value],[`Auto and level ≥ ${hi.value}%: stop pump`,A&&L>=+hi.value],[`Level ≥ ${HH}%: high level alarm`,L>=HH],[`Level ≤ ${LL}%: low level alarm`,L<=LL]].forEach(([t,v],i)=>{text(rules[i],t);rules[i].classList.toggle('t',v)});

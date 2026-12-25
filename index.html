@@ -201,7 +201,7 @@ $('mclear').onclick=()=>{S[sel].fault='';draw()};
 $('mpause').onclick=()=>{paused=!paused;$('mpause').setAttribute('aria-pressed',paused);txt($('mpause'),paused?'Resume':'Pause')};
 for(let i=0;i<KEEP;i++)tick();
 draw();drawLog();new ResizeObserver(()=>chart(S[sel],P[par])).observe($('mchart'));
-new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('mon'));
+new IntersectionObserver(e=>seen=e.at(-1).isIntersecting).observe($('mon'));
 setInterval(()=>{if(paused||!seen||document.hidden)return;const n=log[0];tick();draw();if(log[0]!==n)drawLog()},1000);
 }
 </script>
@@ -244,7 +244,7 @@ $('pause').onclick=()=>{paused=!paused;$('pause').setAttribute('aria-pressed',pa
 lo.oninput=()=>{if(+hi.value<+lo.value+10)hi.value=+lo.value+10;draw()};hi.oninput=()=>{if(+lo.value>+hi.value-10)lo.value=+hi.value-10;draw()};dm.oninput=draw;
 for(let i=0;i<N+60;i++)step();
 draw();const ro=new ResizeObserver(trend);ro.observe($('trend'));
-let seen=true;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('hmi'));
+let seen=true;new IntersectionObserver(e=>seen=e.at(-1).isIntersecting).observe($('hmi'));
 setInterval(()=>{if(!paused&&seen&&!document.hidden){step();draw()}},DT*1000);
 }
 </script>

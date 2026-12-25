@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nguyen Gia Bao | Automation Engineer</title>
-<meta name="description" content="Automation and electrical engineer in Ho Chi Minh City. PLC/SCADA, Modbus, data loggers and remote monitoring. Try a pump and tank control screen in the browser.">
+<meta name="description" content="Automation and electrical engineer in Ho Chi Minh City. I build and run the software that monitors about 20 wastewater stations. Try a small version in the browser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio-17pao.vercel.app/">
 <meta property="og:title" content="Nguyen Gia Bao | Automation Engineer">
-<meta property="og:description" content="PLC/SCADA, Modbus, data loggers and remote monitoring. Includes a working pump and tank control screen.">
+<meta property="og:description" content="I build and run the software that monitors about 20 wastewater stations. Cause a fault on the sample screen and see the alert.">
 <meta property="og:image" content="https://portfolio-17pao.vercel.app/img/share.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nguyen Gia Bao, Automation Engineer, next to a pump and tank control screen">
+<meta property="og:image:alt" content="Nguyen Gia Bao, Automation and Electrical Engineer, above a station monitoring screen with a COD alert at Station 03">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06343b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -38,35 +38,44 @@ h1{font-size:clamp(3.1rem,8.4vw,6.6rem);line-height:.92}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid currentColor;border-radius:4px;font-weight:600;text-decoration:none}.btn.y{background:var(--amb);border-color:var(--amb);color:var(--ink)}.btn:hover{text-decoration:underline}
 .work{padding-bottom:clamp(56px,7vw,96px)}
-.hmi{background:var(--hmi);border:10px solid #29363a;border-radius:12px;margin-top:-150px;box-shadow:0 18px 40px #06343b40}
+.hmi{background:var(--hmi);border:10px solid #29363a;border-radius:12px}.hmi.top{margin-top:-150px;box-shadow:0 18px 40px #06343b40}.hmi h4{margin:0;font:700 1.1rem var(--head)}
 .bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:10px 16px;background:var(--hmi2)}.bar strong{font:700 1.2rem var(--head)}
 #alarm{margin-left:auto;display:flex;align-items:center;gap:12px;min-height:44px;padding:0 14px;border-radius:4px;font-weight:600;background:var(--hmi)}
 #alarm.on{background:var(--red);color:#fff}#alarm.ack{background:#fff;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
 .panel{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
-.mimic{padding:12px 16px;border-right:2px solid var(--hmi2)}.mimic svg{width:100%;height:auto}.mimic text{font:600 15px var(--head);fill:var(--ink)}
+.mimic{padding:12px 16px;border-right:2px solid var(--hmi2)}.mimic svg{width:100%;height:auto}.mimic text{font:600 19px var(--head);fill:var(--ink)}
 .face{padding:16px;display:grid;gap:14px;align-content:start}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-button{font:600 1rem Barlow,"Segoe UI",sans-serif;min-height:44px;padding:0 14px;border:2px solid #5d6d6a;border-radius:4px;background:#f4f6f5;color:var(--ink);cursor:pointer}button:hover:not(:disabled){background:#fff}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}button:disabled{opacity:.5;cursor:not-allowed}
+button{font:600 1rem Barlow,"Segoe UI",sans-serif;min-height:44px;padding:0 14px;border:2px solid #5d6d6a;border-radius:4px;background:#f4f6f5;color:var(--ink);cursor:pointer}button:hover:not(:disabled,[aria-pressed=true]){background:#fff}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}button:disabled{opacity:.5;cursor:not-allowed}
 #alarm button{min-height:34px;border:0}
 label{display:grid;grid-template-columns:1fr auto;font-weight:500}output{font-weight:600;font-variant-numeric:tabular-nums}input[type=range]{grid-column:1/-1;width:100%;height:32px;margin:0;accent-color:var(--pet2)}
-.low{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);border-top:2px solid var(--hmi2)}.low>div{padding:12px 16px 16px}.low>div:first-child{border-right:2px solid var(--hmi2)}.low h4{margin:0 0 8px;font:700 1.05rem var(--head)}
-#trend{width:100%;height:150px;background:#f4f6f5}
+.low{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);border-top:2px solid var(--hmi2)}.low>div{padding:12px 16px 16px}.low>div:first-child{border-right:2px solid var(--hmi2)}.low h4{margin-bottom:8px}
+#trend{width:100%;height:130px;background:#f4f6f5}
 #now{font-weight:600;margin-bottom:6px}.rules li{display:grid;grid-template-columns:14px 1fr;gap:10px;align-items:baseline;padding:5px 0;color:var(--soft)}.rules li::before{content:"";width:12px;height:12px;border:2px solid #5d6d6a;border-radius:50%}.rules li.t{color:var(--ink);font-weight:600}.rules li.t::before{background:var(--run);border-color:var(--run)}.rules li.a.t::before{background:var(--red);border-color:var(--red)}
 .imp{transform-origin:150px 262px}.on .imp{animation:s 1s linear infinite}.flow{opacity:0}.on .flow.i,.flow.o.go{opacity:1;animation:f .7s linear infinite}
 @keyframes s{to{transform:rotate(360deg)}}@keyframes f{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
-.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px 56px;padding-top:32px}.note p+p{margin-top:10px}
 .by{color:var(--soft);margin-top:6px}.cap{font-size:.94rem;color:var(--soft);margin-top:10px}
 .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;align-items:center;padding-top:clamp(56px,7vw,96px)}.proj.r{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.proj.r figure{order:-1}
-.proj li,.two li{padding:9px 0;border-top:1px solid var(--hmi2)}.proj ul{margin-top:18px}.proj li:first-child{border-top:2px solid var(--ink)}
+.proj>div:first-child li{padding:9px 0;border-top:1px solid var(--hmi2)}.proj>div:first-child ul{margin-top:18px}.proj>div:first-child li:first-child{border-top:2px solid var(--ink)}
 figure img{border:1px solid var(--hmi2);border-radius:6px}
+.bar b{margin-left:auto;font-variant-numeric:tabular-nums}
+.mp{display:grid;grid-template-columns:200px minmax(0,1fr) 316px}.mp>div{padding:14px 16px}.mp>div+div{border-left:2px solid var(--hmi2)}
+.ms{display:grid;gap:6px;align-content:start}.ms button{display:grid;grid-template-columns:14px 1fr;gap:0 10px;align-items:center;text-align:left;padding:6px 10px;border-color:transparent;background:none}.ms button::before{box-sizing:border-box;content:"";width:14px;height:14px;border-radius:50%;background:var(--run)}.ms small{grid-column:2;font-size:.9rem;font-weight:500}
+.ms button[aria-pressed=true]{background:#f4f6f5;border-color:var(--ink);color:var(--ink)}.ms .bad::before{background:var(--red);border-radius:2px}.ms .warn::before{background:var(--amb);border-radius:2px;transform:rotate(45deg) scale(.85)}.ms .gone::before{background:none;border:3px solid currentColor}
+.mh{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;min-height:34px}.hmi .mh h4{font-size:1.6rem}#mstate{padding:2px 12px;border-radius:4px;font-weight:600;color:#fff;background:var(--run)}#mstate.bad{background:var(--red)}#mstate.warn{background:var(--amb);color:var(--ink)}#mstate.gone{background:#4b5b58}
+.mr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:12px}.mr button{padding:8px 10px;text-align:left;line-height:1.25;font-weight:500}.mr b{display:block;font:700 1.55rem/1.1 var(--head);font-variant-numeric:tabular-nums}.mr small{display:block;font-size:.85rem}.mr .over b{color:var(--red)}.mr .over[aria-pressed=true] b{color:#ffb3a6}.mr.old b{opacity:.45}
+.mc{margin:12px 0 6px;font-size:.95rem}#mchart{width:100%;height:170px;background:#f4f6f5}
+.mb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 18px}.mb button{padding:0 4px}.mk li{display:grid;grid-template-columns:1fr auto;padding-top:8px}.mk i{grid-column:1/-1;height:6px;margin-top:4px;background:linear-gradient(#5d6d6a 0 0) 0/var(--p,0%) 100% no-repeat #f4f6f5}.mk .hit{font-weight:600;color:var(--red)}.mk .hit i{background-image:linear-gradient(var(--red) 0 0)}
+.ml{display:grid;grid-template-columns:200px minmax(0,1fr);border-top:2px solid var(--hmi2)}.ml>*{padding:14px 16px}.ml p{font-size:.95rem;line-height:1.4;margin-top:4px}.ml ol{border-left:2px solid var(--hmi2);min-height:128px;display:grid;gap:6px;align-content:start}.ml li{display:grid;grid-template-columns:52px 1fr;gap:10px;font-weight:500}.ml li.new{font-weight:600}.ml time{font-variant-numeric:tabular-nums}.ml .bad span{color:var(--red)}.ml .ok span{color:var(--run)}
+.by+p{margin-top:10px}.mimic{display:grid;align-content:center}.pump{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)}.pump p+p{margin-top:10px}.sign figure{max-width:430px}.sign img{border:0}
 .fault{background:var(--hmi);margin-top:clamp(56px,7vw,96px);padding-block:clamp(40px,5vw,68px)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:28px}.steps li{border-top:4px solid var(--ink);padding-top:14px}.steps li:nth-child(2){border-color:var(--red)}.steps li:nth-child(3){border-color:var(--run)}.steps b{display:block;font:700 1.35rem var(--head);margin-bottom:6px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px;padding-top:clamp(56px,7vw,96px)}.two h3{margin-top:18px;font-size:1.6rem}.two p{margin-top:8px}.two img{aspect-ratio:1500/630}.two .m{object-fit:contain;object-position:50%;background:#fff}
 .exp{background:var(--hmi);padding-block:clamp(56px,7vw,88px)}.exp ol{margin-top:28px}.exp li{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1.2fr);gap:4px 32px;padding:16px 0;border-top:1px solid #93a19d}.exp b{font:700 1.25rem/1.2 var(--head);display:block}.exp time{font-weight:600}
 .sk{padding-block:clamp(56px,7vw,88px)}.sk dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 40px;margin-top:28px}.sk dt{font:700 1.25rem var(--head);border-top:3px solid var(--ink);padding-top:12px}.sk dd{margin-top:6px}
 footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:12px}
-@media(max-width:900px){.hero .w,.panel,.low,.note,.proj,.proj.r{grid-template-columns:minmax(0,1fr)}.proj.r figure{order:0}.mimic,.low>div:first-child{border-right:0;border-bottom:2px solid var(--hmi2)}.steps{grid-template-columns:minmax(0,1fr)}.sk dl{grid-template-columns:repeat(2,minmax(0,1fr))}.exp li{grid-template-columns:150px minmax(0,1fr)}.exp li p{grid-column:2}}
-@media(max-width:620px){.two,.sk dl,.exp li{grid-template-columns:minmax(0,1fr)}.exp li p{grid-column:1}.hmi{border-width:6px;margin-inline:-8px}.mimic,.face,.low>div{padding-inline:10px}nav .x{display:none}#alarm{margin-left:0;width:100%}.mimic text{font-size:19px}}
+@media(max-width:1100px){.pump{grid-template-columns:minmax(0,1fr)}.mp{grid-template-columns:180px minmax(0,1fr)}.mp>.mf{grid-column:1/-1;border-left:0;border-top:2px solid var(--hmi2);display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;grid-auto-flow:column;gap:0 24px}.mb{margin-bottom:0}}
+@media(max-width:900px){.bar span:not(#atext){order:1;flex-basis:100%}.hero .w,.panel,.low,.proj,.proj.r{grid-template-columns:minmax(0,1fr)}.proj.r figure{order:0}.mimic,.low>div:first-child{border-right:0;border-bottom:2px solid var(--hmi2)}.steps{grid-template-columns:minmax(0,1fr)}.sk dl{grid-template-columns:repeat(2,minmax(0,1fr))}.exp li{grid-template-columns:150px minmax(0,1fr)}.exp li p{grid-column:2}}
+@media(max-width:620px){.mp,.ml,.mp>.mf{grid-template-columns:minmax(0,1fr)}.mp>.mf{display:block}.mp>div+div,.ml ol{border-left:0;border-top:2px solid var(--hmi2)}.mp>div,.ml>*{padding-inline:10px}.ms{grid-template-columns:1fr 1fr}.ms button{padding-inline:4px}.mr{grid-template-columns:repeat(6,minmax(0,1fr))}.mr button{grid-column:span 2}.mr button:nth-child(n+4){grid-column:span 3}.mb{margin-bottom:18px}.sk dl,.exp li{grid-template-columns:minmax(0,1fr)}.exp li p{grid-column:1}.hmi{border-width:6px;margin-inline:-8px}.mimic,.face,.low>div{padding-inline:10px}nav .x{display:none}#alarm{margin-left:0;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.on .imp,.flow{animation:none!important}}
 </style>
 </head>
@@ -74,9 +83,25 @@ footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:
 <a class="skip" href="#work">Skip to work</a>
 <nav class="dark" aria-label="Main"><div class="w"><a class="me" href="#top">Gia Bao</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="x" href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 <header class="hero dark" id="top"><div class="w"><div><h1>Nguyen Gia&nbsp;Bao</h1><p class="role">Automation & Electrical Engineer</p></div>
-<div><p>I work on control systems and the data that comes out of them. Looking for an automation, IoT or technical engineer role in manufacturing.</p><div class="btns"><a class="btn y" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a></div></div></div></header>
+<div><p>At WSC I keep about 20 wastewater monitoring stations running, and I built the software that watches them.</p><div class="btns"><a class="btn y" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a></div></div></div></header>
 <main>
 <section class="work" id="work" aria-labelledby="wh"><div class="w"><h2 class="vh" id="wh">Work</h2>
+<div class="hmi top" id="mon" role="group" aria-label="Station monitoring demo with sample data">
+<div class="bar"><strong>Station monitoring</strong><button id="mpause" aria-pressed="false">Pause</button><span>Sample data. 1 second here = 5 minutes at a station.</span><b id="mclock"></b></div>
+<div class="mp"><div class="ms" id="mlist" role="group" aria-label="Stations"></div>
+<div class="md"><div class="mh"><h4 id="mname"></h4><span id="mstate"></span></div><div class="mr" id="mread" role="group" aria-label="Readings, choose one to see its chart"></div><p class="mc" id="mcap"></p><svg id="mchart" role="img" aria-label="Chart of the chosen reading over the last 3 hours, with its limit"></svg></div>
+<div class="mf"><h4 id="mft"></h4><div class="mb" role="group" aria-labelledby="mft"><button data-f="cod" aria-pressed="false">COD over limit</button><button data-f="frozen" aria-pressed="false">Sensor frozen</button><button data-f="lost" aria-pressed="false">Connection lost</button><button id="mclear">Clear fault</button></div>
+<h4>Checks on every reading</h4><ul class="mk" id="mcheck"><li><span>Over limit</span><output></output><i></i></li><li><span>No new file</span><output></output><i></i></li><li><span>Same value</span><output></output><i></i></li></ul></div></div>
+<div class="ml"><div><h4>Alert messages</h4><p>The real system sends these by Zalo and email. This page sends nothing.</p></div><ol id="mlog" role="log" aria-live="polite" aria-label="Alert messages"></ol></div></div>
+<article class="proj"><div><h3>Station monitoring system</h3><p class="by">Node.js, SQLite, FTP, Zalo bot</p><ul><li>Watches about 20 wastewater stations</li><li>Sends alerts by Zalo and email</li><li>Exports Excel, PDF and original files</li><li>Customers check readings with Zalo commands</li></ul><p style="margin-top:14px">I built it from server setup to daily use. The screen above is a small copy made for this page. It follows the main alert rules of the real system.</p></div>
+<figure><img src="img/monitor-1600.webp" srcset="img/monitor-800.webp 800w,img/monitor-1600.webp 1600w" sizes="(max-width:900px) 94vw,780px" width="1600" height="925" decoding="sync" alt="Monitoring screen with a list of eight stations. Station 03 is open and its COD reading is marked over the limit."><figcaption class="cap">The real program with sample data. The interface is in Vietnamese.</figcaption></figure></article>
+
+<article class="proj r"><div><h3>CM4 data logger</h3><p class="by">Raspberry Pi CM4, Node.js, Modbus</p><ul><li>Reads sensors over Modbus</li><li>Calibrates with several points on a touchscreen</li><li>Uploads by FTP and retries after a failure</li></ul><p style="margin-top:14px">I extended the company's existing code. It has been piloted at several stations.</p></div>
+<figure><img src="img/logger-1600.webp" srcset="img/logger-800.webp 800w,img/logger-1600.webp 1600w" sizes="(max-width:900px) 94vw,720px" width="1536" height="960" decoding="sync" alt="Data logger touchscreen with seven sensor readings and buttons for maintenance and calibration"><figcaption class="cap">Sample data from a simulated sensor. This is a later version of the interface.</figcaption></figure></article>
+</div>
+<div class="fault"><div class="w"><h3>Finding the cause of an FTP flood</h3><ol class="steps"><li><b>Symptom</b>Stations opened so many FTP sessions that the server became unstable.</li><li><b>Cause</b>The upload code opened a new connection for every file, retried at once, and let runs overlap.</li><li><b>Fix</b>One connection per run, one run at a time, at most 200 files. I deployed it remotely to 11 stations.</li></ol></div></div>
+<div class="w"><article class="proj"><div><h3>RS-485 / Modbus test tool</h3><p class="by">Python</p><p>A Windows program that polls Modbus RTU devices, listens to a live bus, and tests 4–20 mA and pulse modules. Shown in demo mode.</p></div><figure><img src="img/rs485-1600.webp" srcset="img/rs485-800.webp 800w,img/rs485-1600.webp 1600w" sizes="(max-width:900px) 94vw,780px" width="1500" height="630" decoding="sync" alt="RS-485 test tool showing 4 to 20 mA channels and pulse inputs"></figure></article>
+<article class="proj pump"><div><h3>Pump and tank control</h3><p class="by">ESTEC internship, 07/2024 – 09/2024</p><p>I designed and programmed a pump and tank control system with TIA Portal V19 and WinCC Unified.</p><p>This screen is a simulation I made for this page, not the original project. Switch to Manual and overfill the tank to raise the alarm.</p></div>
 <div class="hmi" id="hmi" role="group" aria-label="Pump and tank control simulation">
 <div class="bar"><strong>Pump and tank control</strong><button id="pause" aria-pressed="false">Pause</button><div id="alarm"><span id="atext" role="status">No active alarm</span><button id="ack" hidden>Acknowledge</button></div></div>
 <div class="panel"><div class="mimic"><svg viewBox="0 0 640 340" role="img" aria-label="A pump fills a tank. A level sensor reads the tank and an outlet valve drains it.">
@@ -97,17 +122,8 @@ footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:
 <label for="dm">Water demand<output id="dmo" for="dm"></output><input type="range" id="dm" min="0" max="100" value="35"></label></div></div>
 <div class="low"><div><h4>Tank level, last 60 seconds</h4><svg id="trend" role="img" aria-label="Trend of tank level with the pump start and stop levels"></svg></div>
 <div><h4>Control rules</h4><p id="now"></p><ul class="rules" id="rules"><li></li><li></li><li class="a"></li><li class="a"></li></ul></div></div></div>
-<div class="note"><div><h3>Pump and tank control</h3><p class="by">ESTEC internship, 07/2024 – 09/2024</p></div><div><p>I designed and programmed a pump and tank control system with TIA Portal V19 and WinCC Unified.</p><p>The screen above is a simulation I made for this page, not the original project. Switch to Manual and overfill the tank to raise the alarm.</p></div></div>
-
-<article class="proj"><div><h3>Station monitoring system</h3><p class="by">Node.js, SQLite, FTP, Zalo bot</p><ul><li>Watches about 20 wastewater stations</li><li>Sends alerts by Zalo and email</li><li>Exports Excel, PDF and original files</li><li>Customers check readings with Zalo commands</li></ul><p style="margin-top:14px">I built it from server setup to daily use.</p></div>
-<figure><img src="img/monitor-1600.webp" srcset="img/monitor-800.webp 800w,img/monitor-1600.webp 1600w" sizes="(max-width:900px) 94vw,780px" width="1600" height="925" decoding="sync" alt="Monitoring screen with a list of eight stations. Station 03 is open and its COD reading is marked over the limit."><figcaption class="cap">Sample data. The interface is in Vietnamese.</figcaption></figure></article>
-
-<article class="proj r"><div><h3>CM4 data logger</h3><p class="by">Raspberry Pi CM4, Node.js, Modbus</p><ul><li>Reads sensors over Modbus</li><li>Calibrates with several points on a touchscreen</li><li>Uploads by FTP and retries after a failure</li></ul><p style="margin-top:14px">I extended the company's existing code. It has been piloted at several stations.</p></div>
-<figure><img src="img/logger-1600.webp" srcset="img/logger-800.webp 800w,img/logger-1600.webp 1600w" sizes="(max-width:900px) 94vw,720px" width="1536" height="960" decoding="sync" alt="Data logger touchscreen with seven sensor readings and buttons for maintenance and calibration"><figcaption class="cap">Sample data from a simulated sensor. This is a later version of the interface.</figcaption></figure></article>
-</div>
-<div class="fault"><div class="w"><h3>Finding the cause of an FTP flood</h3><ol class="steps"><li><b>Symptom</b>Stations opened so many FTP sessions that the server became unstable.</li><li><b>Cause</b>The upload code opened a new connection for every file, retried at once, and let runs overlap.</li><li><b>Fix</b>One connection per run, one run at a time, at most 200 files. I deployed it remotely to 11 stations.</li></ol></div></div>
-<div class="w two"><article><img src="img/rs485-1600.webp" srcset="img/rs485-800.webp 800w,img/rs485-1600.webp 1600w" sizes="(max-width:620px) 94vw,570px" width="1500" height="630" decoding="sync" alt="RS-485 test tool showing 4 to 20 mA channels and pulse inputs"><h3>RS-485 / Modbus test tool</h3><p>A Windows program that polls Modbus RTU devices, listens to a live bus, and tests 4–20 mA and pulse modules. Shown in demo mode.</p><p class="by">Python</p></article>
-<article><img class="m" src="img/sign.webp" width="775" height="690" decoding="sync" alt="Confusion matrix of the sign language model for 26 letters"><h3>Sign language recognition</h3><p>Graduation thesis, scored 8.9/10. It reads hand signs from a camera in real time. <a href="https://github.com/17Pao/sign-language-lstm">View the code</a></p><p class="by">Python, MediaPipe, LSTM</p></article></div>
+</article>
+<article class="proj sign"><div><h3>Sign language recognition</h3><p class="by">Python, MediaPipe, LSTM</p><p>Graduation thesis, scored 8.9/10. It reads hand signs from a camera in real time. <a href="https://github.com/17Pao/sign-language-lstm">View the code</a></p></div><figure><img src="img/sign.webp" width="775" height="690" decoding="sync" alt="Confusion matrix of the sign language model for 26 letters"></figure></article></div>
 </section>
 
 <section class="exp" id="experience"><div class="w"><h2>Experience</h2><ol>
@@ -123,7 +139,72 @@ footer{padding-block:clamp(56px,7vw,88px)}footer p{font-size:1.25rem;margin-top:
 <div><dt>Tools</dt><dd>Excel for BOQ, AutoCAD (basic), C (basic)</dd></div>
 <div><dt>Languages</dt><dd>English (TOEIC 800), German (basic)</dd></div></dl></div></section>
 </main>
-<footer class="dark" id="contact"><div class="w"><h2>Contact</h2><p>Based in Ho Chi Minh City.</p><div class="btns"><a class="btn y" href="mailto:ngbao201103@gmail.com">ngbao201103@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/bao-nguyen-8064b0399">LinkedIn</a><a class="btn" href="https://github.com/17Pao">GitHub</a></div></div></footer>
+<footer class="dark" id="contact"><div class="w"><h2>Contact</h2><p>Based in Ho Chi Minh City. Looking for an automation, IoT or technical engineer role in manufacturing.</p><div class="btns"><a class="btn y" href="mailto:ngbao201103@gmail.com">ngbao201103@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/bao-nguyen-8064b0399">LinkedIn</a><a class="btn" href="https://github.com/17Pao">GitHub</a></div></div></footer>
+<script>
+{ // Station monitoring demo. One tick = one 5 minute reading. Sample data only.
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',KEEP=36,CONFIRM=2,LOST=12,SAME=24;
+const P=[{n:'pH',u:'',d:2,lo:5.5,hi:9,y:[4,10]},{n:'COD',u:'mg/L',d:1,hi:90,y:[0,150]},{n:'TSS',u:'mg/L',d:1,hi:100,y:[0,150]},{n:'NH4',u:'mg/L',d:2,hi:5,y:[0,8]},{n:'Flow',u:'m³/h',d:1,y:[0,60]}];
+const LABEL={ok:'Normal',bad:'Over limit',warn:'Sensor may be frozen',gone:'Connection lost'};
+const base=[[7.1,48,31,1.8,22],[6.9,37,24,1.2,15],[7.3,55,40,2.4,34],[7,42,28,1.6,18],[7.4,61,46,2.9,27],[6.8,33,20,.9,12]];
+const S=base.map((b,i)=>({name:'Station 0'+(i+1),b,i,h:[],fault:'',missed:0,over:0,same:1,state:'ok',last:null}));
+let sel=2,par=1,t=5*60,paused=false,seen=true;const log=[];
+const clock=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const out=(p,v)=>p.hi!==undefined&&(v>p.hi||v<p.lo);
+const txt=(e,v)=>{if(e.textContent!==v)e.textContent=v};
+function sample(s){
+  const v=s.b.map((b,k)=>+(b*(1+.05*Math.sin(t/70+s.i*2+k)+.03*(Math.random()-.5))).toFixed(P[k].d));
+  if(s.fault==='cod')v[1]=+(126+6*Math.random()).toFixed(1);
+  if(s.fault==='frozen'&&s.last)v[1]=s.last[1];
+  return v;
+}
+function say(s,c,m){log.unshift({t,c,m:s.name+': '+m});log.length=Math.min(log.length,4)}
+function read(s){
+  if(s.fault==='lost'){s.missed++;s.h.push(null)}
+  else{const v=sample(s);s.missed=0;s.over=out(P[1],v[1])?s.over+1:0;s.same=s.last&&s.last[1]===v[1]?s.same+1:1;s.last=v;s.at=t;s.h.push(v)}
+  if(s.h.length>KEEP)s.h.shift();
+  const n=s.missed>=LOST?'gone':s.missed?s.state:s.over>=CONFIRM?'bad':s.same>=SAME?'warn':'ok';
+  if(n===s.state)return;
+  s.state=n;
+  say(s,n,n==='bad'?`COD ${s.last[1].toFixed(1)} mg/L, limit 90. ${CONFIRM} readings in a row.`:n==='gone'?'no new file for 60 minutes. Check the connection.':n==='warn'?`COD stayed at ${s.last[1].toFixed(1)} mg/L for ${SAME} readings. Check the sensor.`:'back to normal.');
+}
+function tick(){t+=5;S.forEach(read)}
+const list=S.map((s,i)=>{const b=document.createElement('button');b.append(s.name,document.createElement('small'));b.onclick=()=>{sel=i;draw()};$('mlist').append(b);return b});
+const cells=P.map((p,k)=>{const b=document.createElement('button');b.append(p.n+(p.u?' ':''),document.createElement('b'),document.createElement('small'));b.onclick=()=>{par=k;draw()};$('mread').append(b);return b});
+const fb=[...document.querySelectorAll('[data-f]')];
+function draw(){
+  const s=S[sel],p=P[par];
+  txt($('mclock'),clock(t));
+  list.forEach((b,i)=>{const q=S[i].state;b.className=q;b.setAttribute('aria-pressed',i===sel);txt(b.lastChild,q==='warn'?'Sensor frozen?':LABEL[q])});
+  txt($('mname'),s.name);txt($('mstate'),LABEL[s.state]);$('mstate').className=s.state;
+  $('mread').classList.toggle('old',s.missed>0);
+  cells.forEach((b,k)=>{const q=P[k],v=s.last[k];b.setAttribute('aria-pressed',k===par);b.className=out(q,v)?'over':'';txt(b.children[0],v.toFixed(q.d));txt(b.children[1],q.u||'5.5 to 9')});
+  txt($('mcap'),`${p.n}, last 3 hours. ${p.lo?`Limits ${p.lo} and ${p.hi}`:p.hi?`Limit ${p.hi} ${p.u}`:'No limit set'}. Last file ${clock(s.at)}.`);
+  txt($('mft'),'Cause a fault at '+s.name);fb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===s.fault));
+  [[s.over,CONFIRM,`${Math.min(s.over,CONFIRM)} of ${CONFIRM} readings`],[s.missed,LOST,`${Math.min(s.missed*5,60)} of 60 min`],[s.same>1?s.same:0,SAME,`${Math.min(s.same>1?s.same:0,SAME)} of ${SAME} readings`]].forEach(([a,m,l],i)=>{const e=$('mcheck').children[i];txt(e.children[1],l);e.children[2].style.setProperty('--p',Math.min(100,a/m*100)+'%');e.classList.toggle('hit',a>=m)});
+  chart(s,p);
+}
+function drawLog(){
+  $('mlog').replaceChildren(...(log.length?log:[{m:'No alerts. Cause a fault above to see one.'}]).map(l=>{const e=document.createElement('li');if(!l.t){e.style.display='block';e.textContent=l.m;return e}
+  e.className=l.c;const a=document.createElement('time'),b=document.createElement('span');a.textContent=clock(l.t);b.textContent=l.m;e.append(a,b);return e}));
+}
+function el(n,a,x){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e}
+function chart(s,p){
+  const c=$('mchart'),w=c.clientWidth,h=170,r=46,[a,b]=p.y,Y=v=>h-10-(v-a)*(h-20)/(b-a),X=i=>8+(KEEP-s.h.length+i)*(w-r-16)/(KEEP-1);
+  const g=[];[p.lo,p.hi].forEach(v=>{if(v!==undefined)g.push(el('path',{d:`M0 ${Y(v)}H${w-r}`,stroke:'#b8240f','stroke-width':2,'stroke-dasharray':'6 5'}),el('text',{x:w-r+8,y:Y(v)+5,'font-size':15,'font-weight':600,fill:'#b8240f'},v))});
+  let d='',pen=false,q;s.h.forEach((v,i)=>{if(!v){pen=false;return}d+=(pen?'L':'M')+X(i).toFixed(1)+' '+Y(v[par]).toFixed(1);pen=true;q=[X(i),Y(v[par]),v[par]]});
+  g.push(el('path',{d,fill:'none',stroke:'#1c6c93','stroke-width':3,'stroke-linejoin':'round'}));
+  if(q)g.push(el('circle',{cx:q[0],cy:q[1],r:5,fill:out(p,q[2])?'#b8240f':'#1c6c93'}));
+  c.replaceChildren(...g);
+}
+fb.forEach(b=>b.onclick=()=>{const s=S[sel];s.fault=s.fault===b.dataset.f?'':b.dataset.f;if(s.fault)par=1;draw()});
+$('mclear').onclick=()=>{S[sel].fault='';draw()};
+$('mpause').onclick=()=>{paused=!paused;$('mpause').setAttribute('aria-pressed',paused);txt($('mpause'),paused?'Resume':'Pause')};
+for(let i=0;i<KEEP;i++)tick();
+draw();drawLog();new ResizeObserver(()=>chart(S[sel],P[par])).observe($('mchart'));
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('mon'));
+setInterval(()=>{if(paused||!seen||document.hidden)return;const n=log[0];tick();draw();if(log[0]!==n)drawLog()},1000);
+}
+</script>
 <script>
 {
 const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',HH=90,LL=10,N=240,DT=.25;
@@ -150,7 +231,7 @@ function draw(){
 }
 function el(t,a,s){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(s)e.textContent=s;return e}
 function trend(){
-  const s=$('trend'),w=s.clientWidth,h=150,r=44,Y=v=>h-8-v*(h-16)/100;
+  const s=$('trend'),w=s.clientWidth,h=130,r=44,Y=v=>h-8-v*(h-16)/100;
   const g=[];for(const [v,c] of [[HH,'#b8240f'],[+hi.value,'#465855'],[+lo.value,'#465855'],[LL,'#b8240f']])g.push(el('path',{d:`M0 ${Y(v)}H${w-r}`,stroke:c,'stroke-dasharray':'5 5'}),el('text',{x:w-r+6,y:Y(v)+5,'font-size':14,fill:c},v+'%'));
   g.push(el('polyline',{points:hist.map((v,i)=>((N-hist.length+i)*(w-r)/(N-1)).toFixed(1)+','+Y(v).toFixed(1)).join(' '),fill:'none',stroke:'#1c6c93','stroke-width':3}));
   s.replaceChildren(...g);
@@ -163,7 +244,8 @@ $('pause').onclick=()=>{paused=!paused;$('pause').setAttribute('aria-pressed',pa
 lo.oninput=()=>{if(+hi.value<+lo.value+10)hi.value=+lo.value+10;draw()};hi.oninput=()=>{if(+lo.value>+hi.value-10)lo.value=+hi.value-10;draw()};dm.oninput=draw;
 for(let i=0;i<N+60;i++)step();
 draw();const ro=new ResizeObserver(trend);ro.observe($('trend'));
-setInterval(()=>{if(!paused&&!document.hidden){step();draw()}},DT*1000);
+let seen=true;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('hmi'));
+setInterval(()=>{if(!paused&&seen&&!document.hidden){step();draw()}},DT*1000);
 }
 </script>
 </body></html>
